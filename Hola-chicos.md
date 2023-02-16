@@ -1,0 +1,1 @@
+¡Bienvenidos a la wiki de TIC-e-inteligencias-m-ltiples[http://blog.tiching.com/las-tic-en-el-desarrollo-de-las-inteligencias-multiples/](http://blog.tiching.com/las-tic-en-el-desarrollo-de-las-inteligencias-multiples/)
